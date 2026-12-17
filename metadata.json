@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบันทึกสินค้าชำรุดออนไลน์",
+  "description": "เว็บแอปพลิเคชันสแกนบาร์โค้ดบันทึกสินค้าชำรุด เชื่อมต่อฐานข้อมูลจากไฟล์ พร้อมลิ้งก์สแกนมือถือและรายงานสรุปรายวัน",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
